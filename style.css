@@ -1,0 +1,215 @@
+/* ==========================================================================
+   1. GLOBAL STYLES & CORE COLORS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+body {
+    background-color: #FFFDD0; /* Cream background for the whole site */
+    color: #111111;
+    line-height: 1.6;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==========================================================================
+   2. THEME HANDLING (YAHAN SE RANG BADLENGE)
+   ========================================================================== */
+
+/* HOME PAGE - BLACK THEME */
+.theme-black .main-header,  .theme-black .main-footer {
+    background-color: #111111 !important;
+    color: #FFFDD0 !important;
+}
+.theme-black .widget-title {
+    background-color: #111111 !important;
+    color: #FFFDD0 !important;
+}
+
+/* CURIOUS ASPIE - RED THEME */
+.theme-red .main-header, .theme-red .main-footer {
+    background-color: #D32F2F !important;
+    color: #FFFDD0 !important;
+}
+.theme-red .widget-title {
+    background-color: #D32F2F !important;
+    color: #FFFDD0 !important;
+}
+
+/* ANALYTICAL ASPIE - NAVY BLUE THEME */
+.theme-blue .main-header, .theme-blue .main-footer {
+    background-color: #1A365D !important;
+    color: #FFFDD0 !important;
+}
+.theme-blue .widget-title {
+    background-color: #1A365D !important;
+    color: #FFFDD0 !important;
+}
+
+
+/* ==========================================================================
+   3. HEADER & LAYOUT STYLING (BAQI SAB SAME RAHEGA)
+   ========================================================================== */
+.main-header {
+    padding: 20px 0;
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.logo {
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+.nav-links a {
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #FFFDD0 !important; /* Menu ke links hamesha saaf dikhein */
+}
+.main-layout {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 20px;
+}
+.content-area {
+    flex: 7;
+}
+.post-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.featured-image img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border: 1px solid #111111;
+}
+.sidebar {
+    flex: 3;
+    border-left: 1px solid #111111;
+    padding-left: 30px;
+}
+.widget {
+    margin-bottom: 40px;
+}
+.widget-title {
+    font-size: 16px;
+    padding: 5px 10px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+.widget ul {
+    list-style: none;
+}
+.widget ul li {
+    margin-bottom: 10px;
+}
+.main-footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px;
+    font-size: 12px;
+}
+/* ==========================================================================
+   BAQI 3 SECTIONS KE COLORS
+   ========================================================================== */
+
+/* 4. THE ASPIE - YELLOW THEME (Dark Text For Readability) */
+.theme-yellow .main-header, .theme-yellow .main-footer {
+    background-color: #FBC02D !important;
+    color: #111111 !important; /* Kala text */
+}
+.theme-yellow .nav-links a {
+    color: #111111 !important; /* Menu links bhi kale */
+}
+.theme-yellow .widget-title {
+    background-color: #FBC02D !important;
+    color: #111111 !important;
+}
+
+/* 5. REFERENCES - LIME GREEN THEME */
+.theme-lime .main-header, .theme-lime .main-footer {
+    background-color: #4CAF50 !important;
+    color: #FFFDD0 !important;
+}
+.theme-lime .widget-title {
+    background-color: #4CAF50 !important;
+    color: #FFFDD0 !important;
+}
+
+/* 6. CONTACT ME - LIGHT GRAY THEME */
+.theme-gray .main-header, .theme-gray .main-footer {
+    background-color: grey !important;
+    color: #FFFDD0 !important;
+}
+.theme-gray .widget-title {
+    background-color: grey !important;
+    color: #FFFDD0 !important;
+}
+/* ==========================================================================
+   ULTIMATE RESPONSIVE DESIGN (Har Mobile aur Tablet ke liye)
+   ========================================================================== */
+
+/* Tablet ke liye (Screens 1024px se choti) */
+@media (max-width: 1024px) {
+    .main-layout {
+        gap: 20px;
+    }
+}
+
+/* Mobile aur Tablet Portrait ke liye (Screens 768px se choti) */
+@media (max-width: 768px) {
+    .main-layout {
+        flex-direction: column; /* Content aur sidebar upar-neeche ho jayenge */
+        padding: 15px;
+    }
+
+    .content-area, .sidebar {
+        flex: 100%;
+        width: 100%;
+    }
+
+    .sidebar {
+        border-left: none; /* Mobile par side border khatam */
+        border-top: 1px solid #111; /* Upar border aa jayega */
+        padding-left: 0;
+        padding-top: 20px;
+        margin-top: 20px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        display: flex;
+        flex-wrap: wrap; /* Agar links zyada hain toh dusri line mein aa jayenge */
+        justify-content: center;
+    }
+
+    .nav-links a {
+        margin: 5px 10px;
+    }
+}
+.featured-image img {
+    width: 50%;        /* Image box ki poori width le legi */
+    max-height: 350px;  /* Ise aap apne mutabik 300px ya 400px kar sakte hain */
+    object-fit: cover;  /* Yeh photo ko kharab (stretch) nahi hone dega */
+    display: block;
+    margin-bottom: 20px;
+}
